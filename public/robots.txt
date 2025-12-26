@@ -1,0 +1,11 @@
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Disallow admin/cart/checkout pages
+Disallow: /*/cart
+Disallow: /*/checkout
+Disallow: /*/admin
+
+# Sitemap location
+Sitemap: https://example.com/sitemap.xml
